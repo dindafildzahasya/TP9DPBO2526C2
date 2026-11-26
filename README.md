@@ -176,5 +176,3 @@ Action POST yang digunakan:
 ## 6. Dokumentasi Screen Recording
 
 https://github.com/user-attachments/assets/60d2d9cd-cb84-4982-bb46-9b653b37f34a
-
-eks, *MVP (Model View Presenter) Architecture Pattern in Android with Example*: https://www.geeksforgeeks.org/android/mvp-model-view-presenter-architecture-pattern-in-android-with-example/
